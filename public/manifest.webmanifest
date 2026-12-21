@@ -1,0 +1,50 @@
+{
+  "id": "/?source=pwa_shortcut",
+  "name": "Fab the Flippa — Music, Videos & Merch",
+  "short_name": "Fab Flippa",
+  "description": "Official streaming hub, lossless downloads, tour tickets, drum kits, courses, and streetwear from Fab the Flippa.",
+  "start_url": "/?source=pwa_shortcut",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "background_color": "#09090b",
+  "theme_color": "#09090b",
+  "categories": ["music", "entertainment", "shopping"],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Listen & Watch Drops",
+      "short_name": "Drops",
+      "description": "Stream and download Fab the Flippa music and videos",
+      "url": "/?view=drops&source=pwa_shortcut",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    },
+    {
+      "name": "Merch & Sound Store",
+      "short_name": "Store",
+      "description": "Shop clothing, tickets, apps, drum kits, and courses",
+      "url": "/?view=store&source=pwa_shortcut",
+      "icons": [{ "src": "/assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png" }]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "fab-the-flippa",
+  "version": "1.0.0",
+  "description": "Fab the Flippa — Installable PWA for Music & Video Streaming, Downloads, Creator Success Analytics, and Merch Store",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node --no-warnings=ExperimentalWarning server/index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "multer": "^2.0.0"
+  }
+}

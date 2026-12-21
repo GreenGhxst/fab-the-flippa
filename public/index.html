@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#09090b">
+  <meta name="description" content="Fab the Flippa — Stream and download exclusive beats, live hardware videos, clothing, event tickets, apps, drum kits, and masterclasses. Install directly to your iOS or Android home screen.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Fab Flippa">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <title>Fab the Flippa | Music, Visuals, Merch &amp; Studio</title>
+
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/icons/apple-touch-icon-180.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="/assets/hero-studio.webp" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#drops" class="brand-lockup" data-nav="drops" aria-label="Fab the Flippa home">
+        <img src="/assets/icons/icon-192.png" alt="" width="36" height="36" class="brand-mark">
+        <span class="brand-wordmark">
+          <span class="brand-title">Fab the Flippa</span>
+          <span class="brand-sub" id="header-tagline">Analog Cuts &amp; Merch</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <button type="button" class="nav-link" data-view-target="drops" aria-current="page" id="nav-drops">
+          Drops
+        </button>
+        <button type="button" class="nav-link" data-view-target="store" id="nav-store">
+          Merch Store
+        </button>
+        <button type="button" class="nav-link" data-view-target="studio" id="nav-studio">
+          Analytics
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="install-app-btn" class="btn btn-gold btn-shortcut" aria-label="Add Fab the Flippa shortcut to home screen">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="6" y="2" width="12" height="20" rx="2.5"></rect>
+            <path d="M12 7v6"></path>
+            <path d="M9.5 10.5 12 13l2.5-2.5"></path>
+            <path d="M10 18h4"></path>
+          </svg>
+          <span id="install-btn-label">Install App</span>
+        </button>
+
+        <button type="button" id="cart-open-btn" class="btn btn-surface" aria-label="Open shopping bag">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 7h12l1 13H5L6 7z"></path>
+            <path d="M9 7a3 3 0 0 1 6 0"></path>
+          </svg>
+          <span>Bag</span>
+          <span class="count-badge" id="cart-count-badge">0</span>
+        </button>
+
+        <button type="button" id="creator-auth-btn" class="btn btn-ghost" aria-label="Creator Studio sign in">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a4 4 0 0 1 4 4v2H8V6a4 4 0 0 1 4-4z"></path>
+            <rect x="4" y="8" width="16" height="13" rx="2"></rect>
+          </svg>
+          <span id="creator-auth-label">Studio</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="page-main" tabindex="-1">
+    <!-- VIEW 1: DROPS (MUSIC & VIDEOS) -->
+    <section id="view-drops" class="app-view" aria-labelledby="hero-heading">
+      <div class="hero-stage">
+        <div class="hero-media">
+          <picture>
+            <source srcset="/assets/hero-studio.webp" type="image/webp">
+            <img
+              src="/assets/hero-studio.jpg"
+              alt="Fab the Flippa slicing samples on hardware pads in a warm gold-lit dark studio"
+              width="1440"
+              height="810"
+              fetchpriority="high"
+              loading="eager"
+              class="hero-img"
+            >
+          </picture>
+          <div class="hero-scrim" aria-hidden="true"></div>
+        </div>
+
+        <div class="hero-content">
+          <p class="eyebrow">Official Artist App &amp; Vault</p>
+          <h1 id="hero-heading" class="hero-title">Fab the Flippa</h1>
+          <p class="hero-bio" id="hero-bio">
+            Independent producer, hardware beatmaker, and sound designer. Stream exclusive beat tapes, download raw studio drops, grab limited merch, and install the official app directly to your phone.
+          </p>
+
+          <div class="hero-cta-row">
+            <button type="button" id="hero-play-latest" class="btn btn-gold btn-lg">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <path d="M8 5v14l11-7z"></path>
+              </svg>
+              <span>Stream Latest Drop</span>
+            </button>
+
+            <button type="button" id="hero-install-shortcut" class="btn btn-surface btn-lg">
+              <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3v12"></path>
+                <path d="m7 10 5 5 5-5"></path>
+                <path d="M5 21h14"></path>
+              </svg>
+              <span>Add Phone Shortcut (iOS / Android)</span>
+            </button>
+
+            <button type="button" id="hero-jump-store" class="btn btn-ghost btn-lg">
+              <span>Shop Merch &amp; Kits</span>
+            </button>
+          </div>
+
+          <dl class="hero-telemetry-strip" aria-label="Live catalog highlights">
+            <div class="telemetry-stat">
+              <dt>Streamed Plays</dt>
+              <dd id="hero-stat-plays" class="mono-num">—</dd>
+            </div>
+            <div class="telemetry-stat">
+              <dt>Fan Downloads</dt>
+              <dd id="hero-stat-downloads" class="mono-num">—</dd>
+            </div>
+            <div class="telemetry-stat">
+              <dt>Retail Drops</dt>
+              <dd id="hero-stat-products" class="mono-num">—</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+
+      <section class="catalog-section" aria-labelledby="drops-section-heading">
+        <div class="section-bar">
+          <div>
+            <h2 id="drops-section-heading" class="section-title">Music &amp; Video Vault</h2>
+            <p class="section-subtitle">Stream lossless hardware sets, watch live sessions, or download cleared drops directly.</p>
+          </div>
+
+          <div class="filter-controls">
+            <search>
+              <form id="drops-search-form" class="search-form" role="search">
+                <label for="drops-search-input" class="visually-hidden">Search music and videos</label>
+                <input
+                  type="search"
+                  id="drops-search-input"
+                  name="q"
+                  placeholder="Search tracks, BPM, videos…"
+                  autocorrect="off"
+                  autocapitalize="none"
+                  spellcheck="false"
+                  enterkeyhint="search"
+                >
+              </form>
+            </search>
+
+            <div class="chip-row" role="group" aria-label="Filter releases by type">
+              <button type="button" class="filter-chip" data-release-filter="all" aria-pressed="true">All Drops</button>
+              <button type="button" class="filter-chip" data-release-filter="audio" aria-pressed="false">Music</button>
+              <button type="button" class="filter-chip" data-release-filter="video" aria-pressed="false">Videos</button>
+              <button type="button" class="filter-chip" data-release-filter="downloadable" aria-pressed="false">Free Downloads</button>
+            </div>
+          </div>
+        </div>
+
+        <div id="releases-grid" class="media-grid"></div>
+      </section>
+    </section>
+
+    <!-- VIEW 2: RETAIL MERCH STORE -->
+    <section id="view-store" class="app-view" hidden aria-labelledby="store-heading">
+      <div class="view-header">
+        <div>
+          <p class="eyebrow">Official Storefront</p>
+          <h1 id="store-heading" class="view-title">Merch, Tickets, Kits &amp; Studio Tools</h1>
+          <p class="view-desc">
+            Heavyweight apparel, live beat-night passes, custom audio apps, 24-bit drum kits, and video production masterclasses.
+          </p>
+        </div>
+
+        <div class="gateway-status-card" aria-live="polite">
+          <span class="gateway-label">Checkout Status</span>
+          <strong id="store-checkout-mode-label">Reservation Mode (Gateway Pending)</strong>
+          <span class="gateway-note">Cart reserves items &amp; issues confirmation while final payment gateway is wired.</span>
+        </div>
+      </div>
+
+      <div class="section-bar store-toolbar">
+        <div class="chip-row" role="group" aria-label="Filter retail items by category">
+          <button type="button" class="filter-chip" data-store-cat="all" aria-pressed="true">All Retail</button>
+          <button type="button" class="filter-chip" data-store-cat="clothing" aria-pressed="false">Clothing</button>
+          <button type="button" class="filter-chip" data-store-cat="tickets" aria-pressed="false">Event Tickets</button>
+          <button type="button" class="filter-chip" data-store-cat="apps" aria-pressed="false">Apps</button>
+          <button type="button" class="filter-chip" data-store-cat="kits" aria-pressed="false">Drum Kits &amp; Packs</button>
+          <button type="button" class="filter-chip" data-store-cat="courses" aria-pressed="false">Courses &amp; Tutorials</button>
+        </div>
+
+        <search>
+          <form id="store-search-form" class="search-form" role="search">
+            <label for="store-search-input" class="visually-hidden">Search merch store</label>
+            <input
+              type="search"
+              id="store-search-input"
+              name="q"
+              placeholder="Search hoodies, tickets, kits…"
+              autocorrect="off"
+              autocapitalize="none"
+              spellcheck="false"
+              enterkeyhint="search"
+            >
+          </form>
+        </search>
+      </div>
+
+      <div id="products-grid" class="store-grid"></div>
+    </section>
+
+    <!-- VIEW 3: CREATOR ANALYTICS DASHBOARD & STUDIO -->
+    <section id="view-studio" class="app-view" hidden aria-labelledby="studio-heading">
+      <div class="view-header">
+        <div>
+          <p class="eyebrow">Creator Command Center</p>
+          <h1 id="studio-heading" class="view-title">Success Analytics &amp; Upload Studio</h1>
+          <p class="view-desc">
+            Track real-time plays, downloads, unique audience size, repeat visit frequency, home-screen installs, and publish new drops or merch.
+          </p>
+        </div>
+        <div id="studio-auth-status-bar" class="studio-header-actions"></div>
+      </div>
+
+      <!-- Locked gate when not signed in as creator -->
+      <div id="studio-locked-gate" class="locked-panel" hidden>
+        <h2>Creator Authentication Required</h2>
+        <p>
+          Your audience telemetry, upload manager, and order ledger are protected so visitors cannot modify your catalog. Sign in with your studio passcode to unlock full analytics and publishing.
+        </p>
+        <div class="locked-actions">
+          <button type="button" id="unlock-studio-cta" class="btn btn-gold btn-lg">Sign In to Creator Studio</button>
+        </div>
+      </div>
+
+      <!-- Authenticated Studio Workspace -->
+      <div id="studio-workspace" hidden>
+        <div class="tabs-shell">
+          <div class="tablist" focusgroup="tablist nomemory" role="tablist" aria-label="Creator Studio Sections">
+            <button type="button" role="tab" id="tab-analytics" aria-selected="true" focusgroupstart>Success Dashboard</button>
+            <button type="button" role="tab" id="tab-post-media" aria-selected="false">Post Music &amp; Videos</button>
+            <button type="button" role="tab" id="tab-manage-merch" aria-selected="false">Merch &amp; Checkout</button>
+          </div>
+
+          <!-- PANEL 1: ANALYTICS DASHBOARD -->
+          <div role="tabpanel" id="panel-analytics" aria-labelledby="tab-analytics" tabindex="0">
+            <div class="tab-panel-inner" id="analytics-container">
+              <p class="loading-note">Loading audience &amp; streaming telemetry…</p>
+            </div>
+          </div>
+
+          <!-- PANEL 2: POST MUSIC & VIDEOS -->
+          <div role="tabpanel" id="panel-post-media" aria-labelledby="tab-post-media" hidden>
+            <div class="tab-panel-inner" id="post-media-container"></div>
+          </div>
+
+          <!-- PANEL 3: MERCH MANAGER & CHECKOUT ADAPTER -->
+          <div role="tabpanel" id="panel-manage-merch" aria-labelledby="tab-manage-merch" hidden>
+            <div class="tab-panel-inner" id="manage-merch-container"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <strong>Fab the Flippa</strong>
+        <span>Direct-to-fan streaming, lossless downloads, merch, and mobile app access.</span>
+      </div>
+      <div class="footer-actions">
+        <button type="button" id="footer-install-btn" class="btn btn-surface">Add App Shortcut to Home Screen</button>
+        <button type="button" id="footer-share-btn" class="btn btn-ghost">Copy / Share App Link</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PERSISTENT STUDIO AUDIO PLAYER BAR -->
+  <aside id="studio-player" class="studio-player" hidden aria-label="Audio playback controls">
+    <div class="player-inner">
+      <div class="player-track-meta">
+        <img id="player-cover" src="/assets/cover-album.jpg" alt="" width="48" height="48" class="player-art">
+        <div class="player-titles">
+          <strong id="player-title" class="player-title-text">Select a track</strong>
+          <span id="player-subtitle" class="player-sub-text">Fab the Flippa</span>
+        </div>
+      </div>
+
+      <div class="player-transport">
+        <div class="player-buttons">
+          <button type="button" id="player-prev-btn" class="icon-btn" aria-label="Previous track">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"></path>
+            </svg>
+          </button>
+          <button type="button" id="player-play-btn" class="play-circle-btn" aria-label="Play or pause">
+            <svg id="player-play-icon" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path d="M8 5v14l11-7z"></path>
+            </svg>
+          </button>
+          <button type="button" id="player-next-btn" class="icon-btn" aria-label="Next track">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+              <path d="M16 6h2v12h-2zm-10 12 8.5-6L6 6z"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="player-scrubber">
+          <span id="player-time-cur" class="mono-num time-readout">0:00</span>
+          <label for="player-seek" class="visually-hidden">Seek playback position</label>
+          <input type="range" id="player-seek" min="0" max="100" value="0" step="0.1" class="seek-slider">
+          <span id="player-time-dur" class="mono-num time-readout">0:00</span>
+        </div>
+      </div>
+
+      <div class="player-extras">
+        <div class="volume-wrap">
+          <button type="button" id="player-mute-btn" class="icon-btn" aria-label="Mute or unmute audio" aria-pressed="false">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            </svg>
+          </button>
+          <label for="player-volume" class="visually-hidden">Volume</label>
+          <input type="range" id="player-volume" min="0" max="1" step="0.02" value="0.9" class="volume-slider">
+        </div>
+
+        <a id="player-download-link" href="#" class="btn btn-gold btn-sm" hidden>Download</a>
+
+        <button type="button" id="player-close-btn" class="icon-btn" aria-label="Stop and close player">
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M18 6 6 18M6 6l12 12"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <audio id="audio-engine" preload="metadata" crossorigin="anonymous"></audio>
+  </aside>
+
+  <!-- NATIVE DIALOG 1: HOME SCREEN INSTALL SHORTCUT (ANDROID & iOS) -->
+  <dialog id="install-dialog" class="studio-dialog" closedby="any" aria-labelledby="install-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div class="dialog-brand-row">
+          <img src="/assets/icons/icon-192.png" alt="Fab the Flippa app icon" width="48" height="48" class="dialog-app-icon">
+          <div>
+            <h1 id="install-dialog-title" class="dialog-title">Add Fab the Flippa to Home Screen</h1>
+            <p class="dialog-kicker">One-tap icon access — no typing web addresses</p>
+          </div>
+        </div>
+        <form method="dialog">
+          <button type="submit" value="close" class="icon-btn" aria-label="Close install instructions">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div id="install-dialog-body" class="dialog-body"></div>
+
+      <div class="dialog-footer">
+        <button type="button" id="install-copy-url-btn" class="btn btn-surface">Copy App Link</button>
+        <button type="button" id="install-native-share-btn" class="btn btn-surface">Share Link</button>
+        <form method="dialog">
+          <button type="submit" value="done" class="btn btn-ghost">Done</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE DIALOG 2: VIDEO CINEMA PLAYER -->
+  <dialog id="video-dialog" class="studio-dialog dialog-wide" closedby="any" aria-labelledby="video-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <p class="dialog-kicker" id="video-dialog-sub">Live Video Stream</p>
+          <h1 id="video-dialog-title" class="dialog-title">Video Release</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" value="close" class="icon-btn" aria-label="Close video player">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div class="dialog-body">
+        <div class="video-frame-wrap">
+          <video id="video-engine" controls playsinline width="1280" height="720" preload="metadata"></video>
+        </div>
+        <p id="video-dialog-desc" class="video-desc"></p>
+        <details id="video-transcript-details" class="transcript-box">
+          <summary>View Video Transcript</summary>
+          <p id="video-transcript-text"></p>
+        </details>
+      </div>
+
+      <div class="dialog-footer">
+        <a id="video-download-link" href="#" class="btn btn-gold" hidden>Download Video</a>
+        <button type="button" id="video-linked-product-btn" class="btn btn-surface" hidden>View Related Pack in Store</button>
+        <form method="dialog">
+          <button type="submit" value="close" class="btn btn-ghost">Close</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE DIALOG 3: SHOPPING BAG & CHECKOUT (WIRED FOR CHECKOUT TBD) -->
+  <dialog id="cart-dialog" class="studio-dialog" closedby="any" aria-labelledby="cart-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <p class="dialog-kicker">Fab the Flippa Retail</p>
+          <h1 id="cart-dialog-title" class="dialog-title">Your Bag &amp; Checkout</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" value="close" class="icon-btn" aria-label="Close shopping bag">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <div id="cart-dialog-body" class="dialog-body"></div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE DIALOG 4: CREATOR STUDIO SIGN IN -->
+  <dialog id="auth-dialog" class="studio-dialog dialog-compact" closedby="any" aria-labelledby="auth-dialog-title">
+    <div class="dialog-shell">
+      <div class="dialog-header">
+        <div>
+          <p class="dialog-kicker">Owner Access</p>
+          <h1 id="auth-dialog-title" class="dialog-title">Creator Studio Sign In</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" value="close" class="icon-btn" aria-label="Close sign in dialog">
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </form>
+      </div>
+
+      <form id="creator-login-form" class="dialog-body stack-form" novalidate>
+        <input type="text" name="username" value="fab-creator" autocomplete="username" class="visually-hidden" tabindex="-1" aria-hidden="true" readonly>
+        <p class="form-intro">
+          Sign in to access your private analytics dashboard, post music or videos, and manage retail merch.
+        </p>
+
+        <div class="field">
+          <label for="studio-passcode-input">Studio Passcode <span aria-hidden="true">*</span></label>
+          <span id="passcode-hint" class="field-hint">
+            Default starter passcode: <code>FLIPPA2026</code> (changeable inside Studio Settings).
+          </span>
+          <div class="password-row">
+            <input
+              type="password"
+              id="studio-passcode-input"
+              name="passcode"
+              autocomplete="current-password"
+              aria-describedby="passcode-hint passcode-error"
+              required
+              autofocus
+              enterkeyhint="done"
+            >
+            <button
+              type="button"
+              id="toggle-passcode-vis"
+              class="btn btn-surface btn-sm"
+              aria-pressed="false"
+              aria-label="Show passcode"
+            >
+              Show
+            </button>
+          </div>
+          <span id="passcode-error" class="field-error" role="alert"></span>
+        </div>
+
+        <div class="dialog-footer spread">
+          <button type="button" id="fill-demo-passcode" class="btn btn-ghost btn-sm">Fill Starter Code</button>
+          <div class="footer-right">
+            <button type="submit" class="btn btn-gold">Unlock Studio</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </dialog>
+
+  <div id="toast-region" class="toast-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
